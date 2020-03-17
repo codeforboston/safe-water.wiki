@@ -1,6 +1,6 @@
 We appreciate that you want to contribute to the Safe Water Project! There are various ways to contribute to the project, outlined in this document.
 
-If you want to contribute, you can get an idea of what we need by checking out our [Trello project board](https://trello.com/b/qP7oYyWn/safe-water), the Github Issues page, or the #water Slack channel. If you have some ideas on what to contribute that you didn't see, we'd love to hear your ideas on our Slack and on Tuesday nights.
+If you want to contribute, you can get an idea of what we need by checking out our [Project board](https://github.com/codeforboston/safe-water/projects/1), the Github Issues page, or the #water Slack channel. If you have some ideas on what to contribute that you didn't see, we'd love to hear your ideas on our Slack and on Tuesday nights.
 
 # Code Contributions Overview
 
