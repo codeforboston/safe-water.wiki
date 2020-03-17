@@ -20,7 +20,7 @@ Most volunteers work in [python](http://python.org) with [pandas](https://pandas
 
 - [Slack channel](https://cfb-public.slack.com): #water
   - [Join Code for Boston's Slack Workplace](https://communityinviter.com/apps/cfb-public/code-for-boston)
-- [Trello - Project Board](https://trello.com/b/qP7oYyWn/safe-water)
+- [Project Board](https://github.com/codeforboston/safe-water/projects/1)
 - [Google Drive - Notes and Research](https://drive.google.com/drive/folders/1FbQE9_NP664lkz4d-Xu4omijLl-HNklz)
 
 # Join Us
