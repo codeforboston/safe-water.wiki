@@ -20,7 +20,7 @@ The basic outline for making contributions is:
 
 We usually merge branches on Tuesday nights at the Code for Boston meetup.
 
-All code goes into the `code/` or `notebooks` subdirectories.
+All code goes into the `code/` or `notebooks/` subdirectories.
 
 P.S. [How to sync your fork with original (upstream) Code for Boston _safe-water_ repo](https://digitaldrummerj.me/git-syncing-fork-with-original-repo/).
 
